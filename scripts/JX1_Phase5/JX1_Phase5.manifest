@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Peregrine Systems",
+	"description": {
+		"": "JX1 Phase 5 — Split cutaway outer casing, joint flanges, access panels, and support frames."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

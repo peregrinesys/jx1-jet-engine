@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Peregrine Systems",
+	"description": {
+		"": "JX1 Phase 1 — Master layout, root component hierarchy, and core parametric dimensions."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

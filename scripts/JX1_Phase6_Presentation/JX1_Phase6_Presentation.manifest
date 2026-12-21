@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Peregrine Systems",
+	"description": {
+		"": "JX1 Phase 6 (Presentation) — Non-destructive presentation mode switcher (FULL, CUTAWAY, INTERNAL, EXPLODED, RESTORE)."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

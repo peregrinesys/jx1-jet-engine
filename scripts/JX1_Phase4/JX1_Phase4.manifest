@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Peregrine Systems",
+	"description": {
+		"": "JX1 Phase 4 — Combustor liner, swept turbine rotor/stator stages, and exhaust nozzle."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

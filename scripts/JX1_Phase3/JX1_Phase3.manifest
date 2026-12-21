@@ -1,0 +1,11 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "Peregrine Systems",
+	"description": {
+		"": "JX1 Phase 3 — Four-stage axial compressor (rotors, stators, and curved blades)."
+	},
+	"version": "1.0.0",
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
