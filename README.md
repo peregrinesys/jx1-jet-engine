@@ -2,6 +2,13 @@
 
 > A modular, 6-phase parametric CAD generator for an educational axial-flow jet engine assembly, built with the Autodesk Fusion Python API by **Peregrine Systems**.
 
+<p align="center">
+  <img src="docs/images/jx1-cutaway-render.png" alt="JX1 Parametric Axial Turbojet Engine — Cutaway Render" width="100%" />
+</p>
+<p align="center">
+  <em>JX1 Phase 6 Cutaway Render — 4-stage axial compressor, annular combustor liner, turbine stage, exhaust nozzle, and split outer casing.</em>
+</p>
+
 ---
 
 ## Overview
@@ -97,6 +104,9 @@ jx1-jet-engine/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── docs/
+│   └── images/
+│       └── jx1-cutaway-render.png
 └── scripts/
     ├── JX1_Phase1/
     │   ├── JX1_Phase1.py
